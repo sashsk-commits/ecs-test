@@ -1,0 +1,22 @@
+{
+  "name": "ecs-hello-world",
+  "version": "0.1.0",
+  "bin": {
+    "ecs-hello-world": "bin/ecs-hello-world.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "cdk": "cdk"
+  },
+  "devDependencies": {
+    "@types/node": "20.4.5",
+    "typescript": "~5.1.6",
+    "aws-cdk": "2.100.0"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.100.0",
+    "constructs": "^10.0.0",
+    "source-map-support": "^0.5.21"
+  }
+}
